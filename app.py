@@ -1,11 +1,9 @@
-"""RPG Guild Manager command-line application
-
+"""RPG Guild Manager
 Run python app.py to start the program
 To reload the sample data, delete guild.db and run the program again
 """
 
 import sqlite3
-
 import crud
 import db
 
@@ -436,7 +434,7 @@ def main():
         ("Quest Stages", stages_menu),
         ("Quest Log", quest_log_menu),
         ("Search", search_menu)
-    ], "Exit")
+    ], "Exit :(")
     conn.close()
     print("Goodbye")
 
