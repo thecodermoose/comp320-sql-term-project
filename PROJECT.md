@@ -4,7 +4,7 @@
 
 I created RPG Guild Manager using Python and SQLite
 
-It is a simple program where I can manage heroes, guilds and quests using a numbered menu
+It is a program where I can manage heroes, guilds and quests using a numbered menu
 
 A user can add new records, view them, update them, delete them and search for records
 
