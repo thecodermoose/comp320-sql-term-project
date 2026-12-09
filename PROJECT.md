@@ -46,7 +46,7 @@ My database has these relationships
 
 ## ERD
 
-The ERD was created using dbdiagram.io. It shows the five database tables and their relationships. The diagram is saved in the project folder as `ERD.pdf`
+The ERD was created using dbdiagram.io. It shows the five database tables and their relationships. The diagram is saved in the project folder as `erd.pdf`
 
 ## CRUD Operations
 
