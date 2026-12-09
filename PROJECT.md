@@ -72,31 +72,12 @@ I added checks to prevent common mistakes
 - Duplicate names are not allowed
 - Entered IDs must exist in the database
 - Hero classes and quest statuses must be valid
-
 I also used database rules such as `PRIMARY KEY`, `FOREIGN KEY`, `NOT NULL`, `UNIQUE` and `DEFAULT`
-
-## How to Run the Program
-
-I used Python and SQLite for this project. SQLite is included with Python through the built-in `sqlite3` module
-
-I also used my own Python files, `app.py`, `crud.py` and `db.py`. No extra packages are needed
-
-To run the program:
-
-1. Open a terminal in the project folder
-2. Type `python app.py`
-3. Press Enter
-
-The program creates `guild.db` and adds the sample records when it is first run
-
-To start again with the original sample data, close the program, delete `guild.db` and run `python app.py` again
 
 ## Testing
 
 I checked the main features using the program menus
-
 I tested adding, viewing, updating, deleting and searching for records
-
 I also checked what happens when I enter an empty name, an incorrect number, an unknown ID or a duplicate name
 
 ## AI Acknowledgement
