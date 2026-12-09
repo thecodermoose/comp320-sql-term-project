@@ -1,14 +1,8 @@
 """Database setup for the RPG Guild Manager
-
 This file creates the five tables and adds sample data the first time the app runs
 """
-
 import sqlite3
-
-
 db_file = "guild.db"
-
-
 def get_connection(file_name=db_file):
     # I open the SQLite database here
     conn = sqlite3.connect(file_name)
